@@ -1,0 +1,2 @@
+ami: ami-091d7d61336a4c68f
+subnet_id: subnet-02fa48c121a08ddaf
