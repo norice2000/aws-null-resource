@@ -8,7 +8,7 @@ resource "aws_instance" "app_server" {
   }
 }
 
-# using null_resource allows us to execute scripts
+# using null_resource allows us to execute scripts not to be confused with userdata script
 resource "null_resource" "ec2_status" {
   provisioner "local-exec" {
     command = "./scripts/health.sh"
